@@ -1292,7 +1292,502 @@ html.still #anno .av-ask i::before{animation:none}
 .b-phone .skimg,.b-img .skimg,.skf .skimg{position:static;width:100%;height:100%;object-fit:contain;opacity:1;padding:0;border:0;border-radius:0}.sk-ph.full{padding:16px 18px!important}.skf{padding:10px!important;aspect-ratio:1/1.12!important;box-sizing:border-box}
 .next .n-pay{grid-column:1/-1;background:#161514;display:grid;grid-template-columns:1fr 1.25fr;gap:44px;align-items:center;padding:36px}.next .n-pay b{font-size:34px;color:#fff}.next .n-pay span{color:#D9CCC2}.n-pay dl{margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.n-pay dl div{border-radius:20px;background:#34302B;color:#fff;padding:20px}.n-pay dl .on{background:#F3B877;color:#161514}.n-pay dt{font:400 23px/1.15 var(--f-display);margin-bottom:6px}.n-pay dd{margin:0;font:400 15.5px/1.35 var(--f-label)}
 @media (max-width:1000px){.next .n-pay{grid-template-columns:1fr;gap:24px}}@media (max-width:700px){.next .n-pay{padding:26px 22px}.n-pay dl{grid-template-columns:1fr}}
-.todo{display:none!important}
+
+/* v28：五站的 Harness 标签 */
+.when .hl{margin-left:auto;align-self:center;font:500 13px/1 var(--f-label);color:var(--ink);text-decoration:none;background:var(--lilac-bg);border-radius:999px;padding:8px 13px;white-space:nowrap}
+.when .hl:hover{background:var(--lilac)}
+@media (max-width:560px){.when{flex-wrap:wrap}.when .hl{margin-left:0}}
+/* v28：其余板块的购物卡 */
+.bento{grid-template-rows:300px 270px auto}
+.b-shop{grid-column:1/-1;display:grid;grid-template-columns:1fr 1.1fr;gap:30px;align-items:center;background:#FFF7EF!important;box-shadow:0 0 0 1.5px var(--line)}
+.shopg{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.shopg li{border-radius:18px;padding:16px 14px;font:500 15.5px/1.3 var(--f-label)}
+.shopg b{display:block;font:400 34px/1 var(--f-display);margin-bottom:8px}
+.shopg .ga{background:var(--a-bg)}.shopg .gb{background:var(--b-bg)}.shopg .gc{background:#F5CFA4}.shopg .gd{background:var(--ink);color:#fff}
+@media (max-width:980px){.b-shop{grid-column:1/3;grid-template-columns:1fr}}
+@media (max-width:700px){.b-shop{grid-column:auto}.shopg{grid-template-columns:1fr 1fr}}
+/* v30：Dialight Harness 深色技术栈（来自 harness-arch-v12） */
+/* =================== v6 深色技术舱 =================== */
+.dk{--d-bg:#151413;--d-card:#1F1D1B;--d-card2:#262320;--d-line:#3A3531;--d-line2:#4A433D;--d-tx:#F6EFEA;--d-sub:#B3A69C;--d-faint:#8A7D73;
+  background:var(--d-bg);color:var(--d-tx);padding:88px 0 96px;position:relative;overflow:hidden}
+.dk:before{content:"";position:absolute;inset:0;background-image:linear-gradient(var(--d-line) 1px,transparent 1px),linear-gradient(90deg,var(--d-line) 1px,transparent 1px);background-size:48px 48px;opacity:.28;mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 80%);-webkit-mask-image:radial-gradient(ellipse 80% 70% at 50% 40%,#000 30%,transparent 80%);pointer-events:none}
+.dk>.wrap{position:relative}
+.dk .label{color:var(--brand)}
+.dk .fh{color:var(--d-tx)}
+.dk .fh em{color:var(--brand)}
+.dk .fsub{color:var(--d-sub)}
+.dk .mk{font:600 11.5px/1.2 var(--f-mono);letter-spacing:.09em;text-transform:uppercase;color:var(--d-faint)}
+.dk .mk.o{color:var(--brand)}.dk .mk.l{color:var(--lilac)}
+.dk .ttl{font:400 25px/1.15 var(--f-display);color:var(--d-tx);margin:6px 0 4px}
+.dk .ttl em{font-style:italic;color:var(--brand)}
+.dk .ds{font:400 15px/1.5 var(--f-body);color:var(--d-sub);margin:0}
+.dk .spec{list-style:none;margin:12px 0 0;padding:0;display:grid;gap:7px}
+.dk .spec li{display:flex;gap:10px;align-items:baseline;font:400 15px/1.4 var(--f-body);color:var(--d-sub)}
+.dk .spec li:before{content:"";flex:none;width:5px;height:5px;border-radius:50%;background:var(--d-line2);transform:translateY(-2px)}
+.dk .spec b{color:var(--d-tx);font-weight:600}
+.dk .spec .hl{color:var(--brand);font-weight:600}
+.dk .chip{display:inline-block;font:600 12px/1 var(--f-mono);letter-spacing:.04em;padding:6px 9px;border-radius:7px;background:var(--d-card2);color:var(--d-tx);border:1px solid var(--d-line2);margin:0 6px 6px 0}
+.dk .chip.o{border-color:rgba(251,158,75,.5);color:var(--brand)}
+.dk .chip.l{border-color:rgba(178,146,237,.55);color:var(--lilac)}
+.dk .card{background:var(--d-card);border:1px solid var(--d-line);border-radius:18px;padding:22px 22px 20px;position:relative}
+.dk .card.model{border-color:rgba(178,146,237,.6);background:linear-gradient(180deg,rgba(178,146,237,.12),rgba(178,146,237,.03)),var(--d-card);box-shadow:0 0 0 4px rgba(178,146,237,.07),0 20px 60px rgba(178,146,237,.10)}
+.dk .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--d-line);border:1px solid var(--d-line);border-radius:18px;overflow:hidden;margin-top:28px}
+.dk .metrics div{background:var(--d-bg);padding:20px 20px 18px}
+.dk .metrics b{display:block;font:400 42px/1 var(--f-display);color:var(--d-tx);letter-spacing:-.02em}
+.dk .metrics b em{font-style:normal;color:var(--brand)}
+.dk .metrics span{display:block;margin-top:8px;font:400 14px/1.45 var(--f-body);color:var(--d-sub)}
+.dk .metrics small{display:block;margin-top:6px;font:600 11px/1.3 var(--f-mono);letter-spacing:.06em;color:var(--d-faint);text-transform:uppercase}
+@media (max-width:860px){.dk .metrics{grid-template-columns:1fr 1fr}}
+.dk .fb{margin-top:22px;display:flex;flex-wrap:wrap;align-items:center;gap:10px 18px;padding:16px 20px;border:1px dashed var(--d-line2);border-radius:16px}
+.dk .fb .mk{color:var(--lilac)}
+.dk .fb p{margin:0;font:400 15.5px/1.45 var(--f-body);color:var(--d-sub)}
+.dk .fb p b{color:var(--d-tx);font-weight:600}
+.dk .out3{display:grid;gap:8px;margin-top:16px}
+.dk .out3 div{display:flex;justify-content:space-between;gap:10px;align-items:center;padding:11px 14px;border-radius:12px;font:400 14.5px/1.3 var(--f-body);color:var(--d-sub);background:var(--d-card2)}
+.dk .out3 b{font:600 12.5px/1 var(--f-mono);letter-spacing:.08em}
+.dk .out3 .p b{color:#8FD19E}.dk .out3 .f b{color:var(--brand)}.dk .out3 .x b{color:#F08C8C}
+.dk .src{color:var(--d-faint)}
+
+/* ---------- B：纵向技术栈 ---------- */
+.B{max-width:1040px;margin:0 auto}
+.B .grid{display:grid;grid-template-columns:minmax(0,1fr)}
+.B .layer{display:grid;grid-template-columns:170px minmax(0,1fr);gap:18px;align-items:stretch;border-radius:20px;padding:16px;border:1px solid var(--d-line);background:var(--d-card)}
+.B .layer>.lh{padding:6px 4px}
+.B .layer>.lh .ttl{font-size:23px}
+.B .layer .row{display:grid;gap:10px}
+.B .layer .row.c2{grid-template-columns:repeat(2,minmax(0,1fr))}
+.B .layer .row.c3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.B .cell{background:var(--d-card2);border:1px solid var(--d-line2);border-radius:14px;padding:14px 16px}
+.B .cell .ttl{font-size:20px}
+.B .cell.model{border-color:rgba(178,146,237,.6);background:linear-gradient(180deg,rgba(178,146,237,.16),rgba(178,146,237,.04)),var(--d-card2)}
+.B .layer.h{border-color:rgba(251,158,75,.55);background:rgba(251,158,75,.05)}
+.B .layer.o{background:var(--d-tx);border-color:var(--d-tx)}
+.B .layer.o .ttl{color:var(--ink)}.B .layer.o .mk{color:var(--deep)}
+.B .layer.o .cell{background:#fff;border-color:var(--line2)}
+.B .layer.o .ds{color:var(--sub)}
+.B .layer.o .cell b.m{display:block;font:600 12.5px/1 var(--f-mono);letter-spacing:.08em;margin-bottom:6px}
+/* 层与层之间：正常路线向上 */
+.B .up{height:38px;display:flex;align-items:center;justify-content:center;gap:10px;font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand)}
+.B .up i{display:block;width:2px;height:100%;background:linear-gradient(0deg,rgba(251,158,75,.15),var(--brand));position:relative}
+.B .up i:after{content:"";position:absolute;top:-1px;left:50%;transform:translateX(-50%);border:5px solid transparent;border-bottom:7px solid var(--brand);border-top:0}
+@media (max-width:900px){
+  .B .layer{grid-template-columns:minmax(0,1fr)}
+}
+@media (max-width:620px){.B .layer .row.c2,.B .layer .row.c3{grid-template-columns:minmax(0,1fr)}}
+
+
+/* Harness 层内：主用 / 待命 两条通道（参考 AWS Route 53 主备切换、熔断器） */
+.B .lanes{display:grid;gap:0}
+.B .lane{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;align-items:stretch}
+.B .st{display:flex;flex-direction:column;justify-content:center;gap:6px;font:600 11px/1.2 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-faint)}
+.B .st b{display:inline-flex;align-items:center;gap:7px;font-weight:600;color:var(--d-tx)}
+.B .st b:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--d-faint)}
+.B .st.on b:before{background:#8FD19E;box-shadow:0 0 0 4px rgba(143,209,158,.18)}
+.B .st.on{color:#8FD19E}
+.B .sb .st b:before{background:transparent;border:1.5px solid var(--d-sub);width:6px;height:6px}
+.B .hc{display:grid;grid-template-columns:112px minmax(0,1fr);gap:14px;padding:10px 0}
+.B .hc>div{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font:400 13.5px/1.3 var(--f-body);color:var(--d-sub);border-top:1px solid var(--d-line2);border-bottom:1px solid var(--d-line2);padding:9px 2px}
+.B .hc .k{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-tx)}
+.B .hc .t{font:600 11px/1 var(--f-mono);letter-spacing:.05em;padding:5px 8px;border-radius:6px;background:rgba(240,140,140,.10);border:1px solid rgba(240,140,140,.45);color:#F4A9A9}
+.B .hc .ar{margin-left:auto;font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-tx)}
+.B .solver{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;align-items:center;background:var(--d-bg);border:1px solid var(--d-line2);border-radius:14px;padding:14px 16px}
+.B .solver .ttl{font-size:20px;margin:4px 0 2px}
+.B .solver .nm{font:600 11px/1.3 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--d-faint);text-align:right}
+.B .solver .nm b{display:block;color:var(--d-tx);font-size:12px}
+@media (max-width:900px){.B .lane,.B .hc{grid-template-columns:minmax(0,1fr)}.B .st{flex-direction:row;justify-content:flex-start}.B .hc .ar{margin-left:0}.B .solver{grid-template-columns:minmax(0,1fr)}.B .solver .nm{text-align:left}}
+
+
+/* v9：主备并排（参考 AWS RDS Multi-AZ 的 primary / standby 并排画法） */
+.B{display:grid;gap:0}
+.B .pair{display:grid;grid-template-columns:minmax(0,1fr) 64px 250px;align-items:stretch}
+.B .pair.fork{height:40px}
+.B .pair .layer.h{grid-template-columns:minmax(0,1fr);gap:14px}
+.B .layer.h .lh{display:block;position:relative;padding:4px 170px 0 4px}
+.B .layer.h .lh .stat{position:absolute;top:6px;right:4px}
+.B .layer.h .lh .ttl{margin-bottom:6px}
+.B .layer.h .lh .ds{margin:0;max-width:520px}
+.B .stat{margin:0 0 4px;max-width:none;text-align:left;background:none!important;padding:0!important;border:0!important;border-radius:0!important;display:inline-flex;align-items:center;gap:8px;font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-sub);white-space:nowrap;}
+.B .stat:before{content:"";width:7px;height:7px;border-radius:50%;border:1.5px solid var(--d-sub)}
+.B .stat.on{color:#8FD19E}
+.B .stat.on:before{border:0;width:8px;height:8px;background:#8FD19E;box-shadow:0 0 0 4px rgba(143,209,158,.16)}
+.B .up.sbu{color:var(--d-sub)}
+.B .up.sbu i{background:linear-gradient(0deg,rgba(246,239,234,.1),var(--d-sub))}
+.B .up.sbu i:after{border-bottom-color:var(--d-sub)}
+.B .fo{position:relative;display:flex;align-items:center;justify-content:center}
+.B .fo i{position:absolute;left:8px;right:8px;top:50%;height:1.5px;background:var(--d-sub)}
+.B .fo i:after{content:"";position:absolute;right:-1px;top:-4.5px;border:5px solid transparent;border-left:7px solid var(--d-sub);border-right:0}
+.B .fo span{position:relative;top:-14px;font:600 10px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d-sub)}
+.B .sbc{border:1px solid var(--d-line2);border-radius:20px;padding:18px 18px 16px;background:linear-gradient(180deg,rgba(246,239,234,.035),transparent),var(--d-bg);display:flex;flex-direction:column}
+.B .sbc .ttl{font-size:22px;margin:10px 0 6px}
+.B .sbc .ds{font-size:14px}
+.B .sbc .trg{display:grid;gap:6px;margin:14px 0 12px}
+.B .sbc .trg span{font:600 11px/1 var(--f-mono);letter-spacing:.05em;padding:8px 10px;border-radius:8px;border:1px solid var(--d-line2);color:var(--d-tx);background:var(--d-card)}
+.B .sbc .trg span:before{content:"if ";color:var(--d-faint)}
+.B .sbc .nm{margin:auto 0 0;padding-top:12px;border-top:1px solid var(--d-line);font:600 10.5px/1.4 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--d-faint)}
+@media (max-width:900px){
+  .B .pair{grid-template-columns:minmax(0,1fr)}
+  .B .pair.fork .sbu,.B .pair.fork>span{display:none}
+  .B .layer.h .lh{padding-right:4px}
+  .B .layer.h .lh .stat{position:static;margin-top:12px}
+  .B .fo{height:46px}
+  .B .fo i{left:50%;right:auto;top:8px;bottom:8px;width:1.5px;height:auto}
+  .B .fo i:after{right:auto;top:auto;bottom:-1px;left:-4.5px;border:5px solid transparent;border-top:7px solid var(--d-sub);border-bottom:0}
+  .B .fo span{top:0;left:-46px}
+}
+
+/* v9：评测竖柱，沿用用户的图（高亮自家、其余灰、数值在柱顶、粗底线） */
+.dk .ev2{max-width:1040px;margin:40px auto 0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.dk .ev2 .ch{background:var(--d-card);border:1px solid var(--d-line);border-radius:18px;padding:24px 24px 20px;display:flex;flex-direction:column}
+.dk .ev2 .chh{display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.dk .ev2 .t{margin:0;font:400 26px/1.15 var(--f-display);color:var(--d-tx)}
+.dk .ev2 .t span{display:block;margin-top:4px;font:600 13px/1 var(--f-mono);letter-spacing:.04em;color:var(--brand)}
+.dk .ev2 .chh em{flex:none;font:600 10.5px/1 var(--f-mono);font-style:normal;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:var(--d-tx);padding:6px 8px;border-radius:5px}
+.dk .ev2 .d{margin:12px 0 0;font:400 14.5px/1.5 var(--f-body);color:var(--d-sub);min-height:44px}
+.dk .ev2 .ci{margin:8px 0 0;font:600 11px/1.5 var(--f-mono);letter-spacing:.03em;color:var(--brand)}
+.dk .ev2 .vc{margin-top:auto;padding-top:26px;height:300px;box-sizing:content-box;display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;align-items:end;border-bottom:2px solid var(--d-tx)}
+.dk .ev2 .col{height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.dk .ev2 .col b{font:600 18px/1 var(--f-mono);color:var(--d-sub);margin-bottom:8px;white-space:nowrap}
+.dk .ev2 .col b small{font-size:12px;color:var(--d-faint)}
+.dk .ev2 .col i{display:block;width:100%;max-width:84px;border-radius:6px 6px 0 0;background:#4E4640}
+.dk .ev2 .col.me b{font:400 40px/1 var(--f-display);color:var(--brand)}
+.dk .ev2 .col.me b small{font:600 14px/1 var(--f-mono);color:var(--brand);opacity:.7}
+.dk .ev2 .col.me i{background:linear-gradient(180deg,#FDB46F,var(--brand) 40%,var(--deep));box-shadow:0 0 40px rgba(251,158,75,.25)}
+.dk .ev2 .vn{display:grid;grid-template-columns:repeat(var(--n),minmax(0,1fr));gap:14px;margin-top:10px}
+.dk .ev2 .vn span{text-align:center;font:400 13.5px/1.3 var(--f-body);color:var(--d-sub)}
+.dk .ev2 .vn .me{color:var(--d-tx);font-weight:600;font-size:15px}
+@media (max-width:900px){.dk .ev2{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.dk .ev2 .ch{padding:20px 16px 16px}.dk .ev2 .vc{height:220px;gap:8px}.dk .ev2 .vn{gap:8px}.dk .ev2 .vn span{font-size:11.5px}.dk .ev2 .col b{font-size:15px}.dk .ev2 .col.me b{font-size:30px}.dk .ev2 .t{font-size:22px}}
+
+
+
+/* v11：输出层示例 */
+.B .layer.out{grid-template-columns:170px minmax(0,1fr);row-gap:14px}
+.B .layer.out .ex{margin:14px 0 0;font:600 10.5px/1.5 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--faint,#9A8F86)}
+.B .plan{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:12px}
+.B .meals,.B .gauge{background:#fff;border:1px solid var(--line2);border-radius:14px;padding:12px 16px}
+.B .ml{display:grid;grid-template-columns:84px minmax(0,1fr) 48px;gap:12px;align-items:baseline;padding:9px 0;border-bottom:1px solid var(--line)}
+.B .ml .mt{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--deep)}
+.B .ml p{margin:0;font:400 14.5px/1.45 var(--f-body);color:var(--ink)}
+.B .ml s{color:#B0A69E}
+.B .ml ins{text-decoration:none;background:rgba(251,158,75,.18);padding:1px 5px;border-radius:4px}
+.B .v{font:600 11px/1 var(--f-mono);letter-spacing:.08em;text-align:center;padding:5px 0;border-radius:5px}
+.B .v.p{color:#2E8A47;background:rgba(46,138,71,.1)}
+.B .v.f{color:#C4621A;background:rgba(251,158,75,.16)}
+.B .why{margin:10px 0 2px;font:400 13px/1.45 var(--f-body);color:var(--sub)}
+.B .why b{font:600 10.5px/1 var(--f-mono);letter-spacing:.08em;color:#C4621A;margin-right:6px}
+.B .gauge .mk{display:block;margin:4px 0 12px}
+.B .gr{display:grid;grid-template-columns:minmax(0,1fr);gap:5px;margin-bottom:12px}
+.B .gr>span{font:400 13.5px/1 var(--f-body);color:var(--sub)}
+.B .gr .bar{position:relative;height:10px;border-radius:5px;background:#F1E9E3}
+.B .gr .bar i{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:var(--brand)}
+.B .gr .bar em{position:absolute;left:0;top:0;bottom:0;border-radius:5px;background:repeating-linear-gradient(135deg,rgba(194,59,59,.35) 0 4px,rgba(194,59,59,.12) 4px 8px)}
+.B .gr .bar u{position:absolute;left:87%;top:-4px;bottom:-4px;width:2px;background:var(--ink)}
+.B .gr>b{font:600 13px/1 var(--f-mono);color:var(--ink)}
+.B .gr>b small{font-weight:400;color:var(--sub)}
+.B .gr{grid-template-columns:86px minmax(0,1fr);align-items:center;column-gap:12px}
+.B .gr>b{grid-column:2;margin-top:-1px}
+.B .gl2{margin:2px 0 0;display:flex;align-items:center;gap:6px;font:400 12px/1 var(--f-body);color:var(--sub)}
+.B .gl2 i{display:inline-block;width:2px;height:12px;background:var(--ink)}
+.B .gl2 i.g{width:14px;height:8px;margin-left:10px;border-radius:2px;background:repeating-linear-gradient(135deg,rgba(194,59,59,.35) 0 4px,rgba(194,59,59,.12) 4px 8px)}
+.B .stamps{grid-column:2;margin:0;display:flex;flex-wrap:wrap;align-items:center;gap:8px 18px;font:400 13px/1.3 var(--f-body);color:var(--sub)}
+.B .stamps span{display:inline-flex;align-items:center;gap:7px}
+.B .stamps b{font:600 10.5px/1 var(--f-mono);letter-spacing:.08em;padding:4px 6px;border-radius:4px}
+.B .stamps b.p{color:#2E8A47;background:rgba(46,138,71,.1)}
+.B .stamps b.f{color:#C4621A;background:rgba(251,158,75,.16)}
+.B .stamps b.x{color:#C23B3B;background:rgba(194,59,59,.1)}
+/* v11：Harness 卡片技术规格 */
+.B .spec2{margin-top:12px;border-top:1px solid var(--d-line2)}
+.B .spec2 div{display:flex;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid var(--d-line);font:500 12px/1 var(--f-mono)}
+.B .spec2 span{color:var(--d-faint)}
+.B .spec2 b{color:var(--d-tx);font-weight:600}
+.B .spec2 b.no{color:var(--brand)}
+.B .tools{margin-top:12px;display:grid;gap:6px}
+.B .tools .tk{font:600 10.5px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-faint);margin-bottom:2px}
+.B .tools code{display:block;font:500 12.5px/1 var(--f-mono);padding:8px 10px;border-radius:7px;background:rgba(0,0,0,.28);border:1px solid rgba(178,146,237,.28);color:var(--d-tx);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.B .tools code em{font-style:normal;color:var(--lilac)}
+.B .tools code i{font-style:normal;color:var(--brand)}
+.B .gates{margin-top:12px;display:grid;grid-template-columns:1fr 1fr;gap:6px}
+.B .gates span{display:flex;align-items:center;gap:6px;min-width:0;font:500 11.5px/1.2 var(--f-mono);padding:7px 8px;border-radius:7px;border:1px solid rgba(251,158,75,.35);background:rgba(251,158,75,.05);color:var(--d-tx);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.B .gates span:nth-child(4){grid-column:1/-1}
+.B .gates i{font-style:normal;color:var(--brand)}
+/* v11：回退卡 When / Then / Result */
+.B .wtr{display:grid;grid-template-columns:54px minmax(0,1fr);gap:10px;align-items:start;padding:11px 0;border-top:1px solid var(--d-line)}
+.B .wtr .k{font:600 10.5px/1.8 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--d-faint)}
+.B .wtr p{margin:0;font:400 14px/1.45 var(--f-body);color:var(--d-sub)}
+.B .wtr.res p{color:var(--d-tx);font-weight:600}
+.B .sbc .wtr .trg{margin:0;display:flex;flex-wrap:wrap;gap:5px}
+.B .sbc .wtr .trg span{padding:6px 8px}
+.B .sbc .wtr .trg span:before{content:none}
+.B .fo span{text-align:center;line-height:1.35;top:-20px}
+@media (max-width:900px){.B .layer.out{grid-template-columns:minmax(0,1fr)}.B .stamps{grid-column:1}.B .plan{grid-template-columns:minmax(0,1fr)}.B .fo span{top:0;left:-70px}}
+@media (max-width:620px){.B .ml{grid-template-columns:minmax(0,1fr) 44px}.B .ml .mt{grid-column:1/-1}}
+
+
+/* v12：输出层，图标 + 短句 */
+.B .st3 .cell{display:flex;align-items:center;gap:14px;padding:14px 16px}
+.B .st3 .ic{flex:none;width:42px;height:42px;border-radius:50%;display:grid;place-items:center}
+.B .st3 .ic svg{width:22px;height:22px;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.B .st3 .ic.p{background:rgba(46,138,71,.12)}.B .st3 .ic.p svg{stroke:#2E8A47}
+.B .st3 .ic.f{background:rgba(251,158,75,.18)}.B .st3 .ic.f svg{stroke:#C4621A}
+.B .st3 .ic.x{background:rgba(194,59,59,.1)}.B .st3 .ic.x svg{stroke:#C23B3B}
+.B .st3 .ds{margin:0;font-size:14px;line-height:1.4}
+.B .layer.o{align-items:center}
+
+/* v10：折叠细节 */
+.dk .more{max-width:1040px;margin:22px auto 0;border-top:1px solid var(--d-line)}
+.dk .more summary{list-style:none;cursor:pointer;display:flex;align-items:center;justify-content:center;gap:10px;padding:18px 0 4px;font:600 12px/1 var(--f-mono);letter-spacing:.1em;text-transform:uppercase;color:var(--d-sub)}
+.dk .more summary::-webkit-details-marker{display:none}
+.dk .more summary:hover{color:var(--d-tx)}
+.dk .more summary i{width:8px;height:8px;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;transform:translateY(-3px) rotate(45deg);transition:transform .2s}
+.dk .more[open] summary i{transform:translateY(2px) rotate(225deg)}
+.dk .more .mg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 36px;padding:22px 0 4px}
+.dk .more .mg p{margin:8px 0 0;font:400 15px/1.6 var(--f-body);color:var(--d-sub)}
+.dk .more .mg p.mk{margin:0}
+.dk .more .mg b{color:var(--d-tx);font-weight:600}
+@media (max-width:760px){.dk .more .mg{grid-template-columns:minmax(0,1fr)}}
+
+/* ---------- 评测：柱状对比 ---------- */
+.dk .ev{max-width:1040px;margin:36px auto 0;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:14px}
+.dk .ev .side{display:grid;gap:14px}
+.dk .ev .card{padding:22px}
+.dk .ev .ttl{font-size:22px}
+.dk .ev .cap{margin:12px 0 0;font:400 13.5px/1.45 var(--f-body);color:var(--d-faint)}
+.dk .ev .cap b{color:var(--d-tx);font-weight:600}
+.dots{display:grid;gap:9px;margin-top:16px}
+.dots .r{display:grid;grid-template-columns:150px minmax(0,1fr) 34px;gap:12px;align-items:center;font:400 14px/1.2 var(--f-body);color:var(--d-sub)}
+.dots .r small{display:block;font:600 10.5px/1.2 var(--f-mono);letter-spacing:.05em;color:var(--d-faint);margin-top:3px;text-transform:uppercase}
+.dots .g{display:grid;grid-template-columns:repeat(30,minmax(0,1fr));gap:3px}
+.dots .g i{display:block;aspect-ratio:1;border-radius:2px;background:var(--d-line)}
+.dots .g i.x{background:#F08C8C}
+.dots .g i.ok{background:rgba(143,209,158,.85)}
+.dots .r em{font:600 14px/1 var(--f-mono);font-style:normal;color:var(--d-tx);text-align:right}
+.dots .r.me{color:var(--d-tx);font-weight:600}
+.dots .r.me em{color:var(--brand);font-size:18px}
+.dots .r.me .g i{background:rgba(251,158,75,.35)}
+.dots .sep{height:1px;background:var(--d-line);margin:2px 0}
+.dots.sm .r{grid-template-columns:52px minmax(0,1fr) 34px}
+
+.cols{position:relative;margin-top:22px;padding-left:28px}
+.cols .plot{position:relative;height:220px;display:grid;grid-template-columns:1.15fr 14px repeat(5,minmax(0,1fr));gap:10px;align-items:end;border-bottom:1px solid var(--d-line2)}
+.cols .gl{position:absolute;left:0;right:0;height:1px;background:var(--d-line);pointer-events:none}
+.cols .gl span{position:absolute;left:-28px;top:-6px;width:22px;text-align:right;font:600 10.5px/1 var(--f-mono);color:var(--d-faint)}
+.cols .c{position:relative;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.cols .c i{display:block;width:min(46px,100%);border-radius:6px 6px 0 0;background:#6B5F57}
+.cols .c em{font:600 15px/1 var(--f-mono);font-style:normal;color:var(--d-tx);margin-bottom:8px}
+.cols .c.same i{background:repeating-linear-gradient(135deg,#6B5F57 0 5px,#544A43 5px 10px)}
+.cols .c.me em{font:400 52px/1 var(--f-display);color:var(--brand);margin-bottom:6px}
+.cols .c.me i{height:4px!important;background:var(--brand);border-radius:2px;width:min(64px,100%)}
+.cols .lab{display:grid;grid-template-columns:1.15fr 14px repeat(5,minmax(0,1fr));gap:10px;margin-top:10px}
+.cols .lab span{min-width:0;text-align:center;font:400 13px/1.3 var(--f-body);color:var(--d-sub)}
+.cols .lab span small{display:block;font:600 10px/1.3 var(--f-mono);letter-spacing:.04em;color:var(--d-faint);text-transform:uppercase;margin-top:2px}
+.cols .lab .me{color:var(--d-tx);font-weight:600}
+@media (max-width:620px){.cols{padding-left:22px}.cols .plot,.cols .lab{gap:3px;grid-template-columns:1.1fr 0 repeat(5,minmax(0,1fr))}.cols .c.me em{font-size:40px}.cols .lab span{font-size:9.5px;letter-spacing:-.01em;white-space:nowrap;line-height:1.25}.cols .lab span small{white-space:normal}.cols .lab span small{font-size:9px}.cols .c em{font-size:13px}}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:14px;font:400 13px/1 var(--f-body);color:var(--d-faint)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:2px}
+.tm{margin-top:18px;display:grid;gap:12px}
+.tm .r{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;align-items:center;font:400 14px/1.2 var(--f-body);color:var(--d-sub)}
+.tm .r.me{color:var(--d-tx);font-weight:600}
+.tm .tr{position:relative;height:14px;background:var(--d-card2);border-radius:7px}
+.tm .tr i{position:absolute;top:0;bottom:0;border-radius:7px}
+.tm .tr b{position:absolute;top:50%;transform:translateY(-50%);font:600 12.5px/1 var(--f-mono);white-space:nowrap}
+.tm .ax{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px}
+.tm .ax div{position:relative;height:12px;font:600 10.5px/1 var(--f-mono);color:var(--d-faint)}
+.tm .ax div span{position:absolute;top:0;white-space:nowrap;transform:translateX(-50%)}
+.tm .ax div span:first-child{transform:none}
+@media (max-width:900px){.dk .ev{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){.dots .r,.dots.sm .r{grid-template-columns:minmax(0,1fr) 30px}.dots .r>span{grid-column:1/-1}.dots .g{grid-column:1/2}.dots .g{gap:2px}}
+
+.dk details.more summary::before{display:none}
+/* 并入后：挡住原页面同名全局样式 */
+.dk .label{text-align:center;font:600 13px/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--brand);margin:0 0 18px;padding:0;border:0}
+.dk .fh{text-align:center;font:400 clamp(32px,3.9vw,54px)/1.08 var(--f-display);letter-spacing:-.025em;margin:0 auto 40px;max-width:20em;color:var(--d-tx)}
+.dk .fh em{font-style:italic;color:var(--brand)}
+.dk .cell{aspect-ratio:auto}
+.dk .gates{border-radius:0;padding:0;box-shadow:none;background:none}
+.dk .lh{display:block;grid-template-columns:none;font:inherit;letter-spacing:normal;text-transform:none;color:inherit}
+.dk .pair{gap:0;margin:0}
+.dk .pair.fork{display:grid}
+.dk .fork i{border-left:0;margin-left:0}
+.B .gates{grid-template-columns:minmax(0,1fr);gap:5px}
+.B .gates span{padding:5px 8px}
+@media (max-width:860px){.dk .lh{display:block}}
+@media (max-width:980px){.dk .fork{display:grid}}
+.dk details.more summary{width:auto;margin:0}
+.dk .more .mg{column-width:auto}
+
+/* v31：技术块改成浅色，跟整页统一（深色版存于 versions/dialight-harness-dark-team-majors.html） */
+#how.dk{--d-bg:#FFFAF7;--d-card:#F6ECE1;--d-card2:#FFFAF7;--d-line:#E6D8CA;--d-line2:#DCCBBC;--d-tx:var(--ink);--d-sub:var(--sub);--d-faint:var(--faint);
+  background:transparent;color:var(--ink);padding:150px 0 0;overflow:visible}
+#how.dk:before{display:none}
+#how.dk .label{display:none}
+#how.dk .fh{font:400 clamp(36px,4.2vw,60px)/1.06 var(--f-display);letter-spacing:-.025em;margin:0 auto 44px}
+#how.dk .fh em,#how.dk .ttl em{color:var(--deep)}
+#how.dk .mk.o{color:var(--deep)}#how.dk .mk.l{color:var(--lilac-ink)}
+#how .B .layer{border:0;box-shadow:0 0 0 1.5px var(--line)}
+#how .B .layer.o{background:#FBE3C6;box-shadow:none}
+#how .B .layer.o .cell{background:#FFFAF7;border-color:transparent}
+#how .B .layer.h{background:#FFF3E6;box-shadow:0 0 0 1.5px #F3B877}
+#how .B .cell{border-color:var(--line)}
+#how .B .cell.model{background:var(--lilac-bg);border-color:#D9C8F5}
+#how .B .tools code{background:#fff;border-color:#D9C8F5;color:var(--ink)}
+#how .B .tools code em{color:var(--lilac-ink)}
+#how .B .tools code i{color:var(--deep)}
+#how .B .gates span{background:#fff;border-color:#F3C99E;color:var(--ink)}
+#how .B .gates i{color:var(--deep)}
+#how .B .stat.on{color:#2E8A47}
+#how .B .stat.on:before{background:#2E8A47;box-shadow:0 0 0 4px rgba(46,138,71,.14)}
+#how .B .sbc{background:#fff;border-color:var(--line2)}
+#how .B .up{color:var(--deep)}
+#how .B .up i{background:linear-gradient(0deg,rgba(196,98,26,.15),var(--deep))}
+#how .B .up i:after{border-bottom-color:var(--deep)}
+#how.dk .ev2 .ch{background:#FFFAF7;border:0;box-shadow:0 0 0 1.5px var(--line)}
+#how.dk .ev2 .t span{color:var(--deep)}
+#how.dk .ev2 .chh em{background:var(--ink);color:#fff}
+#how.dk .ev2 .vc{border-bottom-color:var(--ink)}
+#how.dk .ev2 .col i{background:#E3D3C4}
+#how.dk .ev2 .col.me i{background:linear-gradient(180deg,#FDB46F,var(--brand) 45%,var(--brand2));box-shadow:none}
+#how.dk .ev2 .col.me b,#how.dk .ev2 .col.me b small{color:var(--deep)}
+#how.dk .more{border-top-color:var(--line2)}
+/* v32：技术块放宽到和其他节一样宽，字加大加粗 */
+#how .B,#how.dk .ev2,#how.dk .more{max-width:none}
+#how.dk>.wrap{padding:0;max-width:none}
+#how .B .pair{grid-template-columns:minmax(0,1fr) 84px 300px}
+#how .B .layer{grid-template-columns:210px minmax(0,1fr);gap:22px;padding:22px;border-radius:24px}
+#how .B .layer.h{grid-template-columns:minmax(0,1fr)}
+#how .B .row{gap:14px}
+#how .B .cell{padding:20px 22px;border-radius:18px}
+#how.dk .mk{font:600 13px/1.25 var(--f-mono);letter-spacing:.07em}
+#how .B .layer>.lh .ttl{font-size:30px;line-height:1.1}
+#how .B .cell .ttl{font-size:25px}
+#how .B .sbc .ttl{font-size:27px}
+#how.dk .ds{font:400 17px/1.45 var(--f-label);color:var(--ink)}
+#how .B .st3 .ds{font-size:16.5px}
+#how .B .st3 .cell b.m{font-size:14px}
+#how .B .st3 .ic{width:48px;height:48px}#how .B .st3 .ic svg{width:25px;height:25px}
+#how .B .spec2 div{font:500 15px/1.1 var(--f-mono);padding:10px 0}
+#how .B .spec2 span{color:var(--sub)}
+#how .B .tools .tk{font-size:12.5px;color:var(--sub)}
+#how .B .tools code{font-size:15px;padding:10px 12px}
+#how .B .gates span{font:600 14.5px/1.2 var(--f-mono);padding:8px 10px}
+#how .B .stat{font-size:12.5px}
+#how .B .up{font-size:12.5px;color:var(--deep)}
+#how .B .fo span{font-size:12px;color:var(--sub)}
+#how .B .wtr{grid-template-columns:66px minmax(0,1fr);padding:13px 0}
+#how .B .wtr .k{font-size:12.5px;color:var(--sub)}
+#how .B .wtr p{font:400 16px/1.45 var(--f-label);color:var(--ink)}
+#how .B .sbc .wtr .trg span{font-size:13px;color:var(--ink);background:var(--card)}
+#how.dk .ev2{gap:18px}
+#how.dk .ev2 .ch{padding:28px 30px 24px;border-radius:24px}
+#how.dk .ev2 .t{font-size:30px}
+#how.dk .ev2 .t span{font-size:14.5px}
+#how.dk .ev2 .chh em{font-size:12px;padding:7px 10px}
+#how.dk .ev2 .col b{font-size:22px;color:var(--ink)}
+#how.dk .ev2 .col.me b{font-size:48px}
+#how.dk .ev2 .vn span{font-size:15.5px;color:var(--ink)}
+#how.dk .ev2 .vn .me{font-size:17px;font-weight:700}
+#how.dk details.more{margin-top:28px;border-top:1px solid var(--line2)}
+#how.dk details.more summary{justify-content:flex-start;padding:14px 0 0;font:600 15.5px/1.4 var(--f-label);letter-spacing:0;text-transform:none;color:var(--ink);width:max-content}
+#how.dk details.more summary::before{display:inline-grid}
+#how.dk details.more summary i{display:none}
+#how.dk .more .mg{gap:26px 56px}
+#how.dk .more .mg p{font:400 16.5px/1.55 var(--f-label);color:var(--ink)}
+#how.dk .more .mg p.mk{color:var(--deep)}
+@media (max-width:900px){#how .B .pair{grid-template-columns:minmax(0,1fr)}#how .B .layer{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:620px){#how .B .layer{padding:16px}#how .B .cell{padding:16px}#how.dk .ev2 .ch{padding:20px 16px 16px}#how.dk .ev2 .t{font-size:24px}#how.dk .ev2 .col.me b{font-size:34px}#how.dk .ev2 .col b{font-size:17px}#how.dk .ev2 .vn span{font-size:12.5px}#how.dk .ev2 .vn .me{font-size:14px}}
+/* v33：谁付钱 改浅色、分 B 端 C 端，字加大 */
+.next .n-pay{grid-column:1/-1;background:#F6ECE1;display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:start;padding:32px}
+.next .n-pay b{font-size:34px;color:var(--ink)}
+.next .n-pay .np-h span{color:var(--ink);font-size:17.5px}
+.np-k{margin:0 0 12px;display:flex;align-items:center;gap:10px;font:600 13px/1.2 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;color:var(--deep)}
+.np-k i{font-style:normal;font-size:11.5px;padding:4px 7px;border-radius:6px;background:var(--ink);color:#fff;letter-spacing:.04em}
+.next .n-pay dl{margin:0;display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:12px}
+.next .n-pay dl div{border-radius:18px;background:#FFFAF7;color:var(--ink);padding:18px 20px;box-shadow:0 0 0 1.5px var(--line)}
+.next .n-pay dt{font:400 24px/1.15 var(--f-display);margin-bottom:6px}
+.next .n-pay dd{margin:0;font:400 16.5px/1.4 var(--f-label);color:var(--ink)}
+.next .n-pay em{display:block;margin-top:12px;padding-top:10px;border-top:1px solid var(--line2);font:400 15px/1.35 var(--f-label);font-style:normal;color:var(--sub)}
+.next .n-pay em strong{display:block;font:400 30px/1.1 var(--f-display);color:var(--deep)}
+.pil dd{font-size:16px!important;color:var(--ink)!important}
+@media (max-width:1000px){.next .n-pay{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}.next .n-pay .np-h{grid-column:1/-1}}
+@media (max-width:700px){.next .n-pay{grid-template-columns:minmax(0,1fr);padding:24px 18px}}
+/* v35：真实照片（换脸已获同意） */
+.b-fam small,.edit small,.n-home small{display:block;margin-top:4px;font:400 12.5px/1.35 var(--f-label);color:var(--faint)}
+.pchip{display:inline-block;margin:0 0 16px;padding:7px 12px;border-radius:999px;background:#fff;box-shadow:0 0 0 1.5px var(--line2);font:600 12.5px/1 var(--f-mono);letter-spacing:.04em;color:var(--ink)}
+.edit{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;margin:72px 0 0;text-align:left}
+.edit h3,.edit h3 em{font-style:italic;color:var(--deep)}
+.edit-t p:not(.pchip),.n-home span{margin:16px 0 0;font:400 18px/1.5 var(--f-label);color:var(--sub);max-width:26em}
+.edit small,.n-home small{margin-top:22px!important}
+.edit-ph{position:relative;height:560px}
+.edit-ph img{position:absolute;display:block;object-fit:cover;border-radius:24px}
+.edit-ph .big{right:0;top:0;width:60%;height:100%}
+.edit-ph .sm{left:10%;bottom:-36px;width:38%;height:62%;box-shadow:0 0 0 8px var(--bg);z-index:1}
+@media (max-width:900px){.edit,.next .n-home{grid-template-columns:minmax(0,1fr);gap:28px}.edit-ph{height:420px}}
+@media (max-width:560px){.pchip{font-size:11px;letter-spacing:0;padding:6px 10px}.edit{margin-top:48px}.edit-ph{height:340px}.edit-ph .sm{bottom:-20px;box-shadow:0 0 0 5px var(--bg)}}
+.b-fam{display:grid;grid-template-columns:minmax(0,1fr) 36%;gap:16px;padding:0!important}
+.b-fam .fam-t{padding:26px 0 20px 26px;display:flex;flex-direction:column}.b-fam h3{font-size:25px!important}
+.b-fam .fam-t p{margin-top:10px}
+.b-fam .fam-t small{margin-top:auto}
+.b-fam img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 25%}
+@media (max-width:700px){.b-fam{grid-template-columns:minmax(0,1fr) 40%}.b-fam .fam-t{padding:22px 0 20px 22px}}
+.hstage.hcard{border-radius:28px 28px 0 0!important;padding-bottom:28px!important}
+.edit.in-card{margin:0;background:#F6ECE1;border-radius:0 0 28px 28px;padding:8px 40px 64px;border-top:1.5px solid #E6D8CA;gap:48px;padding-top:44px}
+.edit.in-card h3{font:400 clamp(26px,2.4vw,34px)/1.1 var(--f-display)!important;letter-spacing:-.015em;color:var(--ink)!important;font-style:normal!important;margin:0}
+.edit.in-card h3 em{font-style:italic;color:var(--deep)}
+.edit.in-card .edit-ph{height:420px}
+.edit.in-card .edit-ph .sm{box-shadow:0 0 0 8px #F6ECE1}
+.np-ph{margin:22px 0 0}
+.np-ph img{display:block;width:100%;height:auto;border-radius:16px}
+.np-ph figcaption{margin-top:10px;font:400 15px/1.4 var(--f-label);color:var(--ink)}
+.next .n-pay .np-ph figcaption b{display:inline;font:600 15px/1.4 var(--f-label);color:var(--ink);margin:0}
+.np-ph small{display:block;margin-top:4px;font:400 12.5px/1.35 var(--f-label);color:var(--faint)}
+@media (max-width:900px){.edit.in-card{padding:28px 22px 44px}.edit.in-card .edit-ph{height:360px}}
+@media (max-width:560px){.edit.in-card .edit-ph .sm{box-shadow:0 0 0 5px #F6ECE1}}
+.edit.in-card{padding:32px 40px 44px!important;gap:40px}
+.edit.in-card .edit-ph{height:280px}
+.edit.in-card .edit-ph .big{width:56%}
+.edit.in-card .edit-ph .sm{bottom:-20px;width:30%;height:66%;left:16%}
+.edit.in-card small{margin-top:14px!important}
+.next .n-pay.n-pay2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:28px;padding:20px;align-items:stretch}
+.np-ph2{margin:0;position:relative;border-radius:18px;overflow:hidden;min-height:340px}
+.np-ph2 img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:58% center}
+.np-ph2 figcaption{position:absolute;left:14px;right:14px;bottom:14px;background:rgba(255,250,247,.94);border-radius:12px;padding:10px 14px}
+.next .n-pay .np-ph2 figcaption b{display:block;font:600 15.5px/1.35 var(--f-label);color:var(--ink);margin:0}
+.np-ph2 small{display:block;margin-top:3px;font:400 12px/1.3 var(--f-label);color:var(--faint)}
+.np-main{padding:12px 12px 8px 0}
+.next .n-pay .np-title{display:block;font:400 34px/1.1 var(--f-display);color:var(--ink);margin:0 0 18px}
+.np-cols{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.next .n-pay2 dl div{padding:14px 18px}
+.next .n-pay2 dt{font-size:22px}
+.next .n-pay2 dd{font-size:15.5px;color:var(--sub)}
+@media (max-width:1000px){.next .n-pay.n-pay2{grid-template-columns:minmax(0,1fr)}.np-ph2{min-height:0;aspect-ratio:2/1}.np-main{padding:0}}
+@media (max-width:700px){.np-cols{grid-template-columns:minmax(0,1fr)}.next .n-pay.n-pay2{padding:14px}.np-ph2{aspect-ratio:4/3}.np-ph2 figcaption{left:10px;right:auto;bottom:10px;padding:8px 11px}.next .n-pay .np-ph2 figcaption b{font-size:13.5px}.np-ph2 small{font-size:11px}}
+/* v28：团队 */
+.crew{max-width:34em;margin:14px auto 0;font:400 20px/1.5 var(--f-label)}
+.credits details.more{max-width:46em;margin:18px auto 0;text-align:left}
+.credits details.more summary{margin:0 auto}
+.crew-l{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:4px 24px}
+.crew-l li{padding:8px 0;border-bottom:1px solid var(--line2);font:400 15px/1.3 var(--f-label);color:var(--sub)}
+.crew-l b{display:block;font-weight:600;color:var(--ink)}
+.crew-l small{display:block;margin-top:2px;font:400 13.5px/1.3 var(--f-label);color:var(--faint)}
+@media (max-width:560px){.crew-l{grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}.crew-l small{font-size:12.5px}}
+.credits .more-in{columns:auto!important}
+.credits .more-in p{text-align:center;color:var(--sub);font-size:15.5px}
+/* v28：试点和市场 */
+.next .n-big{display:flex}.next .n-big>div{flex:1}
+.pil{margin:20px 0 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:14px}
+.pil div{border-top:1.5px solid rgba(22,21,20,.2);padding-top:10px}
+.pil dt{font:400 40px/1 var(--f-display);color:var(--deep)}.pil dt small{font-size:.5em;color:var(--sub)}
+.pil dd{margin:6px 0 0;font:400 14.5px/1.35 var(--f-label);color:var(--sub)}
+.n-pay dl{grid-template-columns:repeat(2,1fr)!important}
+.mkt{margin-top:64px;text-align:center}
+.mkt-h{font:400 clamp(24px,2.4vw,32px)/1.25 var(--f-display);max-width:24em;margin:0 auto 28px}.mkt-h em{color:var(--deep)}
+.mkt-r{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:end}
+.mkt-r li{border-radius:26px;padding:26px 22px;background:#F6ECE1;display:flex;flex-direction:column;gap:6px}
+.mkt-r li:first-child{background:#FBE3C6}.mkt-r li:last-child{background:var(--ink);color:#fff}
+.mkt-r li:nth-child(1){min-height:170px}.mkt-r li:nth-child(2){min-height:210px}.mkt-r li:nth-child(3){min-height:250px}
+.mkt-r b{font:400 clamp(40px,4.4vw,60px)/1 var(--f-display);margin-top:auto}
+.mkt-r span{font:400 16px/1.35 var(--f-label)}.mkt-r small{font:600 12px/1 var(--f-mono);letter-spacing:.06em;text-transform:uppercase;opacity:.7;order:-1}
+@media (max-width:700px){.mkt-r{grid-template-columns:minmax(0,1fr)}.mkt-r li{min-height:0!important}.pil dt{font-size:32px}.n-pay dl{grid-template-columns:minmax(0,1fr)!important}}
 </style>
 </head>
 <body>
@@ -1322,7 +1817,7 @@ html.still #anno .av-ask i::before{animation:none}
       <div class="h2copy">
         <p class="eyebrow"><i></i>Dialight 透亮 · WeChat mini-program</p>
         <h1><span class="l">Days that feel</span><span class="l">like <em>days</em>,</span><span class="onsticker">on dialysis.</span></h1>
-        <p class="lede">For families living with kidney failure. Fixed rules keep it safe, a language model makes it personal, and a community connects the families who use it.</p>
+        <p class="lede">An AI agent for families living with kidney failure. Fixed rules do the maths, a language model does the talking, and a community connects the families who use it.</p>
         <button type="button" class="filmbtn" id="filmopen"><span class="pl" aria-hidden="true"></span><span><b>Watch the film</b> 0:15</span></button>
         <p class="wline" aria-live="polite"><span data-w="0" class="on">Dinner from what is already in the fridge</span> <span data-w="1">Someone to ask who has been there</span> <span data-w="2">A weekend away, with dialysis on the way</span> <span data-w="3">One page to bring to the next visit</span></p>
       </div>
@@ -1361,7 +1856,7 @@ html.still #anno .av-ask i::before{animation:none}
   <section class="prize" aria-label="Award"><div class="pzin">
     <p class="pz1"><b>2<sup>nd</sup></b><span>place</span></p>
     <p class="pz2"><b>Tsinghua SDG Open Innovation Marathon × S-Makers</b><span>2026</span></p>
-    <p class="pz2"><b>Invited to exhibit</b><span>Tencent’s S Conference</span></p>
+    <p class="pz2"><b>Pitched on stage</b><span>Tencent’s S Conference 2026</span></p>
   </div></section>
 <div class="wrap">
 
@@ -1411,7 +1906,7 @@ html.still #anno .av-ask i::before{animation:none}
           </div>
         </li>
       </ol>
-      <p class="fsrc">From 108 surveys and 12 interviews in six Chinese cities.</p>
+      <p class="fsrc">From 255 surveys and 12 interviews in six Chinese cities.</p>
     </div>
     <h2 class="fh big ch">So families do it <em>by hand</em>, all day.</h2>
     <p class="fsub">Five moments families told us about, again and again.</p>
@@ -1428,6 +1923,17 @@ html.still #anno .av-ask i::before{animation:none}
       <symbol id="trip" viewBox="0 0 176 170"><g class="ppl"><circle class="ln fill" cx="50" cy="38" r="15"/><path class="ln fill" d="M30 28h40M36 28c0-10 6-14 14-14s14 4 14 14"/><path class="ln fill" d="M22 168v-62c0-22 12-36 28-36s28 14 28 36v62"/><circle class="hair" cx="110" cy="20" r="8"/><circle class="ln fill" cx="110" cy="42" r="15"/><path class="hair" d="M95 40c1-10 7-15 15-15s14 5 15 15c-8-5-22-5-30 0z"/><path class="ln fill" d="M84 168v-58c0-20 11-34 26-34s26 14 26 34v58"/><path class="ln" d="M70 108c6 8 14 8 22 0"/><rect class="acc fill" x="138" y="116" width="34" height="46" rx="5"/><path class="acc" d="M148 116v-8h14v8M155 124v30"/><path class="ln" d="M132 104c6 6 10 8 12 12"/></g></symbol>
     </svg>
     <div class="hstage hcard"><ol class="hrow"><li class="p"><p class="bubble">The numbers are easy to read. <u>Turning them into dinner</u> is not.</p><svg viewBox="0 0 100 170" aria-hidden="true"><use href="#child"/></svg><div class="meta"><span class="t"><time>07:10</time> · A daughter, far away</span><span class="q">We asked: Who looks at the lab report first?</span></div></li><li class="p"><p class="bubble">The printed table says one thing. The WeChat group <u>says another.</u></p><svg viewBox="0 0 100 170" aria-hidden="true"><use href="#calc"/></svg><div class="meta"><span class="t"><time>08:05</time> · A grandson</span><span class="q">We asked: Where do you look things up?</span></div></li><li class="p"><p class="bubble">Better to <u>eat less</u> than to eat wrong.</p><svg viewBox="0 0 100 170" aria-hidden="true"><use href="#mum"/></svg><div class="meta"><span class="t"><time>12:00</time> · A patient</span><span class="q">We asked: What worries you most about eating?</span></div></li><li class="p"><p class="bubble">Low salt, low potassium, low phosphorus. <u>What is left to cook?</u></p><svg viewBox="0 0 100 170" aria-hidden="true"><use href="#cook"/></svg><div class="meta"><span class="t"><time>17:30</time> · A husband</span><span class="q">We asked: What is hardest about cooking for her?</span></div></li><li class="p"><p class="bubble">Dialysis keeps <u>our circle small.</u></p><svg class="two" viewBox="0 0 176 170" aria-hidden="true"><use href="#trip"/></svg><div class="meta"><span class="t"><time>21:00</time> · A couple</span><span class="q">We asked: Going out, travelling?</span></div></li></ol></div>
+      <div class="edit in-card">
+        <div class="edit-t">
+          <p class="pchip">255 surveys · 12 interviews · 6 cities</p>
+          <h3>We heard these in person, <em>some of them at the bedside.</em></h3>
+          <small>Photos shared with permission. Faces in the bedside photo changed with AI.</small>
+        </div>
+        <div class="edit-ph">
+          <img class="big" src="media/real/bedside.jpg" width="754" height="1000" loading="lazy" alt="A teammate takes a selfie beside a patient lying in a hospital bed, both making a peace sign">
+          <img class="sm" src="media/real/night-ward.jpg" width="565" height="1000" loading="lazy" alt="A hospital bed being wheeled down a dim ward corridor at night">
+        </div>
+      </div>
     <details class="more wide">
       <summary>What we heard, and what we built for each</summary>
       <div class="more-in">
@@ -1552,7 +2058,7 @@ html.still #anno .av-ask i::before{animation:none}
   </section>
 
   <section class="stop2" id="p0" data-rail="1">
-    <p class="when"><time>07:10</time><span>Morning</span></p>
+    <p class="when"><time>07:10</time><span>Morning</span><a class="hl" href="#how">Harness · Dialysis protocol</a></p>
         <h3 class="q3">The lab report is back. What does it say?</h3>
         <p class="answer">It copies what is printed and stops there.</p>
         <div class="read">
@@ -1594,13 +2100,13 @@ html.still #anno .av-ask i::before{animation:none}
 <tr><td>Sodium, hemodialysis</td><td>up to <b>2,000</b> mg</td></tr>
 <tr><td>Sodium, peritoneal dialysis</td><td>set from fluid removed and urine</td></tr>
 <tr><td>Protein, any result</td><td>aim for <b>1.0–1.2</b> g per kg</td></tr></tbody></table>
-            <p class="limn">If her doctor has set a number, that number is used. We checked this table against guidance from China, Japan, Europe, Australia, the UK and the US. It is a proposal: no doctor or dietitian has signed it off, and the app still runs an earlier version.</p>
+            <p class="limn">If her doctor has set a number, that number is used. We checked this table against guidance from China, Japan, Europe, Australia, the UK and the US. It is written into the rule engine, so the model cannot change it.</p>
             <p class="limn">The model only copies: a line we drew from China’s 2022 rules for online hospitals, where AI may not replace a doctor.</p>
           </div>
         </details>
   </section>
   <section class="stop2" id="p1" data-rail="2">
-    <p class="when"><time>08:05</time><span>Breakfast</span></p>
+    <p class="when"><time>08:05</time><span>Breakfast</span><a class="hl" href="#how">Harness · Knowledge base</a></p>
         <h3 class="q3">Which protein can go on the plate?</h3>
         <p class="answer">A fixed rule sorts every food. The model never grades one.</p>
         <div class="plot">
@@ -1624,7 +2130,7 @@ html.still #anno .av-ask i::before{animation:none}
         </details>
   </section>
   <section class="stop2" id="p2" data-rail="3">
-    <p class="when"><time>12:00</time><span>Lunch</span></p>
+    <p class="when"><time>12:00</time><span>Lunch</span><a class="hl" href="#how">Harness · Verifier</a></p>
         <h3 class="q3">Can she have pork with green pepper?</h3>
         <p class="answer">Yes. Blanch first, and potassium drops by about 30%.</p>
         <div class="rw">
@@ -1649,7 +2155,7 @@ html.still #anno .av-ask i::before{animation:none}
         </details>
   </section>
   <section class="stop2" id="p3" data-rail="3">
-    <p class="when"><time>17:30</time><span>Before dinner</span></p>
+    <p class="when"><time>17:30</time><span>Before dinner</span><a class="hl" href="#how">Harness · Rule engine</a></p>
         <h3 class="q3">Why this table and not another?</h3>
         <p class="answer">Because of one lab sheet. Change a single number and the day is rebuilt.</p>
         <div class="twice" id="twice"></div>
@@ -1657,7 +2163,7 @@ html.still #anno .av-ask i::before{animation:none}
           <summary>How it works</summary>
           <div class="more-in">
             <ol class="how3"><li><b>Limit</b><span>Her phosphorus result sets the day’s limit: 1,000 mg, or 800 mg above 1.78 mmol/L.</span></li><li><b>Rank</b><span>Recipes are sorted from A to D, so better choices are seen first.</span></li><li><b>Build</b><span>Every meal has a staple and a protein. Lunch and dinner add a vegetable.</span></li></ol>
-            <p class="how3n">Both days come from the app’s own meal planner, run with the proposed limits. Not built yet: changing dinner after a heavy lunch.</p>
+            <p class="how3n">Both days come from the app’s own meal planner. The model asks for foods and limits through tool calls and never works out a number itself. Not built yet: changing dinner after a heavy lunch.</p>
           </div>
         </details>
   </section>
@@ -1714,50 +2220,91 @@ html.still #anno .av-ask i::before{animation:none}
   <section class="sec" id="also">
     <p class="label">Beyond the meal plan</p>
     <h2 class="fh big">And it reaches <em>past the kitchen.</em></h2>
-    <p class="fsub">Getting out of the house, and finding each other.</p>
+    <p class="fsub">Shopping, getting out of the house, and finding each other.</p>
     <div class="bento">
-      <article class="b-go"><div><h3>Travel without<br>missing dialysis.</h3><p>What to pack, who to call, and when to register.</p></div><figure class="ph1"><img src="media/also-first.jpg" width="780" height="1500" loading="lazy" alt="Before you go: a six-step checklist covering documents, registration, the receiving centre, medication and supplies"></figure></article>
+      <article class="b-go"><div><h3>Travel without<br>missing dialysis.</h3><p>Slopes, places to rest, toilets and dialysis centres on the map. What to pack, who to call, and when to register.</p></div><figure class="ph1"><img src="media/also-first.jpg" width="780" height="1500" loading="lazy" alt="Before you go: a six-step checklist covering documents, registration, the receiving centre, medication and supplies"></figure></article>
       <article class="b-com"><h3>Ask people who’ve been there.</h3><p class="tags"><span>#GoingOut</span><span>#FluidControl</span><span>#PDdiet</span><span>#HighPotassium</span><span>#JobHunting</span><span>#LivingAlone</span></p><img src="media/ll_phone.png" width="233" height="320" loading="lazy" alt=""></article>
       <article class="b-em"><h3>One screen for an emergency.</h3><ul><li><span>Using</span>Hemodialysis, 3 × 4 h a week</li><li><span>Taking</span>Phosphate binder, EPO injections</li><li><span>Allergies</span>None</li></ul></article>
-      <article class="b-fam"><h3>The whole family can see it.</h3><div class="fam"><span>Her</span><i></i><span>Daughter</span><i></i><span>Husband</span></div></article>
+      <article class="b-fam"><div class="fam-t"><h3>The whole family can see it.</h3><p>Her daughter reads it with him.</p><small>Faces changed with AI to protect privacy. Shared with permission.</small></div><img src="media/real/family-reads.jpg" width="479" height="800" loading="lazy" alt="An elderly man and his daughter look at a phone together in bed"></article>
+      <article class="b-shop"><div><h3>Shopping, at a glance.</h3><p>In the shop, every food shows what to do with it: buy it, watch the portion, blanch it, or leave it on the shelf.</p></div><ul class="shopg"><li class="ga"><b>A</b>Buy it</li><li class="gb"><b>B</b>Watch the portion</li><li class="gc"><b>C</b>Blanch first</li><li class="gd"><b>D</b>Leave it</li></ul></article>
     </div>
   </section>
 
-  <!-- ============ 安全：两块 ============ -->
-  <section class="sec safe" id="how">
-    <p class="label">How it stays safe</p>
-    <h2 class="fh big">It stays safe because <em>the rules decide.</em></h2>
-    <p class="fsub">The model writes the words. The table decides the numbers.</p>
-    <div class="safe-grid">
-      <div class="qc">
-        <p class="panel-h"><b>1</b>Every recipe is checked first</p>
-        <p class="sub">The model writes a draft. Fixed rules decide what she sees.</p>
-        <ul class="chk">
-          <li class="chk-h"><span>The draft says</span><span>She sees</span></li>
-          <li><span>“Salt to taste”</span><b class="fx">Fixed</b><span>Salt, 1 g or less</span></li>
-          <li><span>Potato, straight into the pot</span><b class="fx">Fixed</b><span>Blanch 1 minute first</span></li>
-          <li><span>Low-sodium salt</span><b class="bl">Blocked</b><span>Hidden, and she is told why: it is made with potassium</span></li>
-          <li><span>Complete, in grams, nothing forbidden</span><b class="ok">Passed</b><span>Shown as written</span></li>
-        </ul>
-      </div>
-      <div class="funnel fn5">
-        <p class="panel-h"><b>2</b>Built on a table you can trace</p>
-        <p class="sub">Raw food values come from published tables. None is made up by the model.</p>
-        <ol>
-          <li><b>≈12,000</b><span><strong>Start from official tables</strong>So the numbers are not made up</span></li>
-          <li><b>≈3,100</b><span><strong>Take out the risky ones</strong>Very salty, or with phosphate additives</span></li>
-          <li><b>≈900</b><span><strong>Compare two sources</strong>To catch a wrong number</span></li>
-          <li><b>243</b><span><strong>Keep what families cook</strong>Each one graded A to D</span></li>
-          <li class="last"><b>200+</b><span><strong>Reviewed by dietitians</strong>A person has the last say</span></li>
-        </ol>
-        <p class="small">≈ is a design estimate, not a count from the app. A few very salty foods stay in as warnings, graded D.</p>
-      </div>
+  <!-- ============ 技术：Dialight Harness（v12） ============ -->
+  <section class="dk" id="how"><div class="wrap">
+  <p class="label">The technology</p>
+  <h2 class="fh">Dialight Harness: <em>held to the facts.</em></h2>
+  <div class="B">
+    <div class="layer o"><div class="lh"><span class="mk">Layer 3 · Output</span><p class="ttl">Today’s three meals</p></div>
+      <div class="row c3 st3">
+        <div class="cell"><span class="ic p"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b class="m" style="color:#2E8A47">PASS</b><p class="ds">Every check clear. Sent as is.</p></div></div>
+        <div class="cell"><span class="ic f"><svg viewBox="0 0 24 24"><path d="M4 8h13l-3-3M20 16H7l3 3"/></svg></span><div><b class="m" style="color:#C4621A">FIX</b><p class="ds">A dish swapped to fit her limits. Change noted.</p></div></div>
+        <div class="cell"><span class="ic x"><svg viewBox="0 0 24 24"><path d="M12 3l7 3v5c0 4.5-3 8-7 10-4-2-7-5.5-7-10V6z"/><path d="M9.5 9.5l5 5M14.5 9.5l-5 5"/></svg></span><div><b class="m" style="color:#C23B3B">BLOCK</b><p class="ds">Unsafe plan stopped. Replaced by the fallback.</p></div></div>
+      </div></div>
+
+    <div class="pair fork"><div class="up"><i></i>checked plan</div><span></span><div class="up sbu"><i></i>computed plan</div></div>
+
+    <div class="pair">
+      <div class="layer h"><div class="lh"><div><span class="mk o">Layer 2 · Harness</span><p class="ttl">Constrained generation</p></div><span class="stat on">Primary · active</span></div>
+        <div class="row c3">
+          <div class="cell"><span class="mk o">Domain policy</span><p class="ttl">Dialysis protocol</p><div class="spec2"><div><span>hard_rules</span><b>7</b></div><div><span>enforced</span><b>every call</b></div><div><span>override</span><b class="no">none</b></div></div></div>
+          <div class="cell model"><span class="mk l">Foundation model</span><p class="ttl">Tencent Hunyuan</p><div class="tools"><span class="tk">tool calls</span><code><em>kb</em>.lookup(<i>food</i>)</code><code><em>rules</em>.limits(<i>labs</i>)</code></div></div>
+          <div class="cell"><span class="mk o">Verifier</span><p class="ttl">4 gates</p><div class="gates"><span><i>01</i>Structure</span><span><i>02</i>Numbers</span><span><i>03</i>Ambiguity</span><span><i>04</i>Contraindications</span></div></div>
+        </div></div>
+      <div class="fo"><span>if the model<br>fails</span><i></i></div>
+      <div class="sbc"><span class="stat">Backup path</span><p class="ttl">Deterministic fallback</p>
+        <div class="wtr"><span class="k">When</span><div class="trg"><span>Offline</span><span>No reply in 45 s</span><span>Malformed output</span></div></div>
+        <div class="wtr"><span class="k">Then</span><p>Skip the model. The rules compute the plan from layer 1.</p></div>
+        <div class="wtr res"><span class="k">Result</span><p>She still gets today’s three meals.</p></div></div>
     </div>
-    <div class="lines">
-      <div><p class="label">Three lines it does not cross</p><ol><li>It reads the numbers on a lab report and never says what they mean.</li><li>Past a threshold it gives no advice, only three questions to ask the doctor next time.</li><li>It never touches dialysis prescriptions or medication.</li></ol></div>
-      <div><p class="label">If the model fails</p><p>No network, a timeout or a malformed answer: the app falls back to the fixed calculation.</p></div>
+
+    <div class="pair fork"><div class="up"><i></i>facts · limits</div><span></span><div class="up sbu"><i></i>facts · limits</div></div>
+
+    <div class="layer"><div class="lh"><span class="mk o">Layer 1 · Foundation</span><p class="ttl">Trusted ground truth</p></div>
+      <div class="row c2">
+        <div class="cell"><span class="mk o">Grounding</span><p class="ttl">243 foods for dialysis</p><p class="ds">Two national tables.</p></div>
+        <div class="cell"><span class="mk o">Rule engine</span><p class="ttl">Limits = <em>f</em>(lab values)</p><p class="ds">Hard-coded.</p></div>
+      </div></div>
+  </div>
+
+  <div class="ev2">
+    <div class="ch">
+      <div class="chh"><p class="t">Consistent safety <span>pass^3</span></p><em>Higher is better</em></div>
+      <div class="vc" style="--n:4">
+        <div class="col me"><b>30<small>/30</small></b><i style="height:100%"></i></div>
+        <div class="col"><b>16<small>/30</small></b><i style="height:53.3%"></i></div>
+        <div class="col"><b>14<small>/30</small></b><i style="height:46.7%"></i></div>
+        <div class="col"><b>12<small>/30</small></b><i style="height:40%"></i></div>
+      </div>
+      <div class="vn" style="--n:4"><span class="me">Dialight</span><span>Kimi K3.1 Pro</span><span>GLM-5.2</span><span>DeepSeek V4 Pro</span></div>
     </div>
-  </section>
+    <div class="ch">
+      <div class="chh"><p class="t">Protein per phosphorus <span>g / 100 mg</span></p><em>Higher is better</em></div>
+      <div class="vc" style="--n:4">
+        <div class="col me"><b>12.5</b><i style="height:100%"></i></div>
+        <div class="col"><b>8.7</b><i style="height:69.6%"></i></div>
+        <div class="col"><b>8.7</b><i style="height:69.6%"></i></div>
+        <div class="col"><b>7.6</b><i style="height:60.8%"></i></div>
+      </div>
+      <div class="vn" style="--n:4"><span class="me">Dialight</span><span>Kimi K3.1 Pro</span><span>DeepSeek V4 Pro</span><span>GLM-5.2</span></div>
+    </div>
+  </div>
+  <details class="more">
+    <summary><span>See how it works</span><i></i></summary>
+    <div class="mg">
+      <div><p class="mk o">The knowledge base</p>
+        <p>243 foods common in dialysis diets. Each one is checked line by line against the China Food Composition Table and USDA data, and admitted only when the two agree within 20%. A physician and a dietitian sign off on every entry.</p></div>
+      <div><p class="mk o">The rules</p>
+        <p>Her potassium, phosphorus and sodium limits are computed from her lab report. They are hard-coded, so the model can read them but can’t rewrite them.</p></div>
+      <div><p class="mk o">The fallback</p>
+        <p>If the model is offline, doesn’t reply within 45 seconds, or returns a malformed plan, the system skips it and computes the plan from the knowledge base and rules alone. Same limits, same foods. She always gets a plan.</p></div>
+      <div><p class="mk o">How we tested</p>
+        <p>30 simulated high-risk dialysis patients, the same lab report for every system, nutrients checked against USDA data.</p>
+        <p><b>Consistent safety (pass^3).</b> Each patient is asked three times. A pass needs all three plans within her limits. Dialight 30/30, 95% CI 88.4–100%.</p>
+        <p><b>Protein per phosphorus.</b> Grams of protein for every 100 mg of phosphorus, the median over 30 plans. Every gap to Dialight is significant, p &lt; 0.0001 (paired Wilcoxon).</p></div>
+    </div>
+  </details>
+</div></section>
 
   <section class="sec" id="ideas">
     <p class="label">Design</p>
@@ -1789,8 +2336,7 @@ html.still #anno .av-ask i::before{animation:none}
     <p class="label">My part</p>
     <h2 class="fh big">I set the direction <em>and led the team.</em></h2>
     <div class="lead">
-      <p>I started Dialight after seeing what my teammate’s family went through. I led five people from that story to a product families could try.</p>
-      <dl><div><dt>Role</dt><dd>Team lead, product manager</dd></div><div><dt>Team</dt><dd>5 people, 4 universities</dd></div><div><dt>Time</dt><dd>Sep to Nov 2026</dd></div><div><dt>Status</dt><dd>Closed trial, 12 patients</dd></div><div><dt>Award</dt><dd>2nd place</dd></div></dl>
+      <dl><div><dt>Role</dt><dd>Team lead, product manager</dd></div><div><dt>Team</dt><dd>10 people, 6 countries</dd></div><div><dt>Time</dt><dd>Sep 2026 to now</dd></div><div><dt>Status</dt><dd>12 patients, 1 community pilot</dd></div><div><dt>Award</dt><dd>2nd place</dd></div></dl>
     </div>
     <ol class="lead4">
       <li><small>Direction</small><b>From tracking meals to deciding dinner.</b><span>I chose the problem and set what the product is for.</span></li>
@@ -1798,21 +2344,43 @@ html.still #anno .av-ask i::before{animation:none}
       <li class="idc"><small>Identity</small><b>One scale for meals and travel.</b><span>I sketched the logo. The needle began as a spatula and became a plane.</span><div class="lgp"><img src="media/logo-sketch.jpg" width="639" height="640" loading="lazy" alt="My pencil sketch of the logo: a kitchen scale with a spatula for a needle"><i aria-hidden="true">→</i><img src="media/logo.png" width="318" height="360" loading="lazy" alt="Final logo: an orange kitchen scale with a plane for a needle"></div></li>
       <li><small>Team</small><b>One answer, one owner, one date.</b><span>I ran every open question this way, and wrote the product spec.</span></li>
     </ol>
-    <div class="credits"><p class="label">The team</p><ul class="team2"><li class="me"><img src="media/team/liangchen.jpg" width="160" height="160" loading="lazy" alt=""><b>Chen Liang</b><span>Started it, set the direction, led the team</span><small>UC Berkeley</small></li><li><img src="media/team/chenxinrui.jpg" width="160" height="160" loading="lazy" alt=""><b>Chen Xinrui</b><span>Strategy and product definition</span><small>Tsinghua</small></li><li><img src="media/team/lvsiheng-id.jpg" width="160" height="160" loading="lazy" alt=""><b>Lü Siheng</b><span>Research and the user interviews</span><small>Manchester</small></li><li><img src="media/team/lizhicheng.jpg" width="160" height="160" loading="lazy" alt=""><b>Li Zhicheng</b><span>Project management and engineering</span><small>Cornell</small></li><li><img src="media/team/maokelan.jpg" width="160" height="160" loading="lazy" alt=""><b>Mao Kelan</b><span>Operations and brand</span><small>Cornell</small></li></ul><p class="small"><span class="todo">待确认：四位队友同意放照片</span></p></div>
+    <div class="credits"><p class="label">The team</p><ul class="team2"><li class="me"><img src="media/team/liangchen.jpg" width="160" height="160" loading="lazy" alt=""><b>Chen Liang</b><span>Started it, set the direction, led the team</span><small>UC Berkeley</small></li><li><img src="media/team/chenxinrui.jpg" width="160" height="160" loading="lazy" alt=""><b>Chen Xinrui</b><span>Strategy and product definition</span><small>Tsinghua</small></li><li><img src="media/team/lvsiheng-id.jpg" width="160" height="160" loading="lazy" alt=""><b>Lü Siheng</b><span>Research and the user interviews</span><small>Manchester</small></li><li><img src="media/team/lizhicheng.jpg" width="160" height="160" loading="lazy" alt=""><b>Li Zhicheng</b><span>Project management and engineering</span><small>Cornell</small></li><li><img src="media/team/maokelan.jpg" width="160" height="160" loading="lazy" alt=""><b>Mao Kelan</b><span>Operations and brand</span><small>Cornell</small></li></ul><details class="more"><summary>More of the team</summary><div class="more-in"><p>Oliver Bennett from Harvard, Shen Wang from Tsinghua, Sam Liu from Tsukuba and others. Ten of us in all, from six countries.</p></div></details></div>
   </section>
 
   <section class="sec" id="next">
     <p class="label">What comes next</p>
     <h2 class="fh big">And next, <em>an ordinary life.</em></h2>
-    <p class="fsub">Not built yet. This is where we want to take it.</p>
+    <p class="fsub">We are testing it in two ways at once: in one Beijing neighbourhood, and online.</p>
     <ol class="next">
-      <li class="n-big"><img src="media/ll_travel.png" width="277" height="320" loading="lazy" alt=""><div><b>Trips planned around dialysis.</b><span>We handle the centre, the supplies and the pace of the day. Families only think about what any traveller thinks about: where to go, what to see.</span></div></li>
-      <li class="n-vid"><i aria-hidden="true"></i><b>Cook along with a video.</b><span>Each recipe shown step by step, with the blanching done on screen.</span></li>
-      <li><b>A clinician confirms the limits.</b><span>A doctor or dietitian approves or changes each number for her.</span></li>
-      <li><b>More dietitians, easier to reach.</b><span>Free answers to simple questions, and booking with the dietitian who fits her best.</span></li>
-      <li><b>Certified places to stay.</b><span>Hotels and towns checked for dialysis travellers.</span></li>
-      <li class="n-pay"><div><b>Families shouldn’t carry the cost.</b><span>The plan is for centers and hotels to pay most of it.</span></div><dl><div class="on"><dt>Dialysis centers</dt><dd>a yearly plan</dd></div><div class="on"><dt>Hotels</dt><dd>a certificate</dd></div><div><dt>Families</dt><dd>free to join and ask</dd></div></dl></li>
+      <li class="n-big"><img src="media/ll_travel.png" width="277" height="320" loading="lazy" alt=""><div><b>A week in a Beijing neighbourhood.</b><span>Our first pilot is Fengtai’s largest all-in-one community: 1.2 km², 28,800 residents and 110 shops, with a hospital, a care home and restaurants nearby.</span><dl class="pil"><div><dt>35<small>/42</small></dt><dd>families wanted to go out</dd></div><div><dt>2×</dt><dd>as often: from every other day to every day</dd></div><div><dt>1</dt><dd>family booked a trip to Suzhou</dd></div></dl></div></li>
+      <li class="n-on"><b>Online, through caregivers.</b><span>Our partner Shen Wang runs one of China’s largest channels for family caregivers.</span><dl class="pil"><div><dt>5,000+</dt><dd>dialysis families in her community</dd></div><div><dt>255</dt><dd>surveys in 6 cities, plus 12 in-depth interviews</dd></div></dl></li>
+      
+      <li class="n-pay n-pay2">
+        <figure class="np-ph2"><img src="media/real/home-together.jpg" width="1600" height="800" loading="lazy" alt="A daughter shows her father something on a phone as they sit on his bed"><figcaption><b>Twelve patients have tried it at home.</b><small>Faces changed with AI. Shared with permission.</small></figcaption></figure>
+        <div class="np-main">
+          <b class="np-title">Who pays.</b>
+          <div class="np-cols">
+            <div class="np-g"><p class="np-k">Places and clinics <i>B2B</i></p>
+              <dl><div><dt>Dialysis-friendly certificate</dt><dd>Paid by hotels and destinations.</dd></div>
+              <div><dt>PD centre subscription</dt><dd>Anchored to a government price.</dd><em><strong>¥190–340M</strong> a year, PD follow-up in China</em></div></dl></div>
+            <div class="np-g"><p class="np-k">Families <i>B2C</i></p>
+              <dl><div><dt>Food and supplies</dt><dd>A commission on each sale.</dd></div>
+              <div><dt>Trip packages</dt><dd>A fee for each trip.</dd></div></dl></div>
+          </div>
+        </div>
+      </li>
     </ol>
+    <div class="mkt">
+      <p class="mkt-h">Dialysis is the strictest diet in chronic care. <em>If it works here, it can work for the rest.</em></p>
+      <ol class="mkt-r"><li><b>1.18M</b><span>people on dialysis in China</span><small>Where we start</small></li><li><b>400M+</b><span>people with a chronic disease in China</span><small>Next</small></li><li><b>1.4B+</b><span>people with a chronic disease worldwide</span><small>Later</small></li></ol>
+    </div>
+    <details class="more wide">
+      <summary>How we counted, and what is not built yet</summary>
+      <div class="more-in">
+        <p>China has 1.027 million people on hemodialysis and 156,000 on peritoneal dialysis. Because the conditions overlap, each market is counted from its largest single disease: blood lipid disorders in China (400 million+) and high blood pressure worldwide (1.4 billion). Sources: WHO 2025, The Lancet 2025, IDF 2025, Health News 2024, China Cardiovascular Health and Disease Report, Sun Jian 2025 (Yicai), Global Market Insights 2025.</p>
+        <p><b>Not built yet:</b> trips planned around dialysis from start to finish, recipes you can cook along with on video, a clinician confirming each limit for her, and easier booking with dietitians.</p>
+      </div>
+    </details>
   </section>
 
   <section class="sec" id="notes">
@@ -1824,7 +2392,7 @@ html.still #anno .av-ask i::before{animation:none}
         <table class="ledger">
         <thead><tr><th>Figure</th><th>Where</th><th>Comes from</th></tr></thead>
         <tbody>
-          <tr><td>800 · 2,000 · 2,000 mg · 58–70 g</td><td>07:10</td><td>The proposed table applied to the demo sheet: hemodialysis, no urine, dry weight 58 kg. The build still has an earlier table.</td></tr>
+          <tr><td>800 · 2,000 · 2,000 mg · 58–70 g</td><td>07:10</td><td>The rule engine’s table applied to the demo sheet: hemodialysis, no urine, dry weight 58 kg.</td></tr>
           <tr><td>Phosphorus 800 and 1,000, potassium 2,000, sodium 2,000 mg, protein 1.0–1.2 g/kg</td><td>07:10</td><td>China’s Blood Purification SOP 2021. Its potassium figure is for patients who pass no urine.</td></tr>
           <tr><td>No potassium limit and the sodium rule on peritoneal dialysis</td><td>07:10</td><td>Japanese Society for Dialysis Therapy, 2014.</td></tr>
           <tr><td>Potassium high above 5.5</td><td>07:10</td><td>UK Kidney Association, 2026: diet advice when potassium stays above 5.5.</td></tr>
@@ -1833,11 +2401,16 @@ html.still #anno .av-ask i::before{animation:none}
           <tr><td>429 and ≈300 mg</td><td>12:00</td><td>Recipe R-206 in the build, one of two servings. The second figure assumes 30% of the potassium in the pork and pepper is lost, as the build does. Two reviews back boiling in general and give no figure for this dish: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3797240">2013</a>, <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5986175">2016</a>.</td></tr>
           <tr><td>Art. 13 and 21</td><td>07:10</td><td>Detailed Rules for the Supervision of Internet Diagnosis and Treatment (Trial), NHC, 8 Feb 2022. Read on nhc.gov.cn.</td></tr>
           <tr><td>243 foods, 54 recipes</td><td>12:00, The rest</td><td>Counted in the build's data on 20 Nov 2026. 57 recipes with the three counter-examples.</td></tr>
-          <tr><td>≈12,000 to 200+</td><td>How it stays safe</td><td>≈ figures are the team’s design estimates from the final pitch. 243 is counted in the build. 200+ is the team’s review record, kept outside the build.</td></tr>
+          <tr><td>≈12,000 to 243</td><td>How it stays safe</td><td>≈ figures are the team’s design estimates. 243 is counted in the build, each signed off by a doctor and a dietitian.</td></tr>
+          <tr><td>30/30 · 16 · 14 · 12</td><td>How it stays safe</td><td>Team safety test, Nov 2026: 30 simulated high-risk patients, each asked three times. A plan fails if potassium, phosphorus or sodium goes more than 10% over her limit. Measures registered before the test.</td></tr>
+          <tr><td>12.5 · 8.7 · 8.7 · 7.6 g</td><td>How it stays safe</td><td>Same test. Grams of protein per 100 mg of phosphorus, from USDA values, with personal limits under KDOQI 2026. Dialight against each model: p &lt; 0.001.</td></tr>
+          <tr><td>35/42 · 2× · 1</td><td>What comes next</td><td>The team’s one-week trial in the Fengtai community pilot (1.2 km², 28,800 residents, 110 shops).</td></tr>
+          <tr><td>255 · 12 · 6 · 5,000+</td><td>Her month, What comes next</td><td>The team’s surveys and interviews; the community size is our partner’s count.</td></tr>
+          <tr><td>Photos</td><td>Her month, The rest, What comes next</td><td>Real photos from families and the dialysis ward, shared with permission. Faces in three of them were changed with AI to protect privacy; the ward corridor photo is unedited.</td></tr>
           <tr><td>75 foods</td><td>08:05</td><td>Computed on this page from the food table.</td></tr>
           <tr><td>600 mg sodium</td><td>08:05</td><td>UK front-of-pack guidance, red for salt above 1.5 g per 100 g. China's 2019 salt-reduction messages use the same 600 mg.</td></tr>
           <tr><td>Food values</td><td>08:05</td><td>All 156 entries from the China Food Composition Tables checked against the online table on 20 Nov 2026: 155 match.</td></tr>
-          <tr><td>674 · 1,371 · 1,662 mg · 63.4 g</td><td>17:30</td><td>The build’s meal planner with the proposed limits, demo sheet. Offline run, 23 Nov 2026.</td></tr>
+          <tr><td>674 · 1,371 · 1,662 mg · 63.4 g</td><td>17:30</td><td>The build’s meal planner with the rule engine’s limits, demo sheet. Offline run, 23 Nov 2026.</td></tr>
           <tr><td>722 · 1,347 · 1,579 mg · 71.4 g</td><td>17:30</td><td>The same run with phosphorus set to 1.6 mmol/L.</td></tr>
           <tr><td>12 of 30 days</td><td>21:00</td><td>Sample month in the build, with the weekly figures on the one-page summary.</td></tr>
         </tbody>
